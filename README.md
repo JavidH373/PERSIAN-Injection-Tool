@@ -1,58 +1,66 @@
-PERSIAN Injection | A Graphical Sqlmap Tool
-PERSIAN Injection is a Graphical User Interface (GUI) for Windows that simplifies and accelerates the workflow of using the powerful sqlmap tool. Designed for web security specialists and bug bounty hunters, this tool facilitates the SQL Injection penetration testing process, allowing you to handle everything from database discovery to table data extraction within an intuitive, multi-language interface.
+# PERSIAN Injection | A Graphical Sqlmap Tool
 
-This project is also being prepared for submission to a national cybersecurity competition hosted by the FATA Police.
+A graphical tool designed to simplify and accelerate the workflow of using the powerful `sqlmap` for web security specialists and bug bounty hunters. It facilitates the SQL Injection penetration testing process, allowing you to handle everything from database discovery to table data extraction within an intuitive, multi-language interface.
 
-✨ Key Features
-Intuitive Graphical Interface: Run scans with just a few clicks, no need to memorize complex sqlmap commands.
+> This project is also being prepared for submission to a national cybersecurity competition hosted by the FATA Police.
 
-Multi-Language Support: The user interface is available in English, Persian (پارسی), Turkish (Türkçə), Kurdish (کوردی), and Arabic (العربية).
+---
 
-Streamlined 3-Step Workflow:
+## ✨ Features
 
-Get Databases: Discover all available databases on the target.
+-   **Intuitive Graphical Interface** Run scans with just a few clicks, eliminating the need to memorize complex `sqlmap` commands.
 
-Get Tables: List all tables from a selected database.
+-   **Multi-Language Support** The user interface is available in **English**, **Persian (پارسی)**, **Turkish (Türkçə)**, **Kurdish (کوردی)**, and **Arabic (العربية)**.
 
-Dump Data: Extract the complete contents of a specific table.
+-   **Streamlined 3-Step Workflow**
+    - **Step ❶ Get Databases:** Discover all available databases on the target.
+    - **Step ❷ Get Tables:** List all tables from a selected database.
+    - **Step ❸ Dump Data:** Extract the complete contents of a specific table.
 
-Automatic Setup: If sqlmap is not found on your system, the tool automatically downloads and configures the latest version.
+-   **Automatic Setup** If `sqlmap` is not found on your system, the tool automatically downloads and configures the latest version.
 
-Built-in Sqlmap Updater: Easily keep your sqlmap instance up-to-date from within the tool.
+-   **Built-in Sqlmap Updater** Easily keep your `sqlmap` instance up-to-date from within the tool.
 
-Multi-Tab Support: Manage multiple, independent scanning sessions simultaneously in separate tabs.
+-   **Multi-Tab Support** Manage multiple, independent scanning sessions simultaneously in separate tabs.
 
-Graphical Results Display: Scan results (databases, tables, and their content) are presented in clean, easy-to-read tables.
+-   **Graphical Results Display** Scan results (databases, tables, and their content) are presented in clean, easy-to-read tables.
 
-One-Click Copy: Simply double-click any data in the results table to copy it to your clipboard.
+-   **One-Click Copy** Simply double-click any data in the results table to copy it to your clipboard.
 
-🚀 How It Works
-The tool breaks down the complex sqlmap process into three simple, sequential steps:
+---
 
-Step ❶: Get Databases
-Simply enter the vulnerable target URL and click Execute. The tool automatically identifies the available databases and lists them in a results table.
+## 🚀 Installation
 
-Step ❷: Get Database Tables
-By double-clicking on a database name from the previous step's results, the tool automatically proceeds to this stage, fetching and displaying all tables within that database.
+To get started with PERSIAN Injection, follow these simple steps:
 
-Step ❸: Get Table Data (Dump)
-Similarly, double-clicking on a table name will trigger the final step, which dumps all the data from that table and presents it in a new, comprehensive table.
+1.  **Download the Executable:** Download the latest release of `PERSIAN_Injection.exe` from the **[Releases](https://github.com/JavidH373/PERSIAN-Injection-Tool/releases)** section of this GitHub repository. 
+    *(Note: Remember to update this link to your actual repository releases page.)*
 
-🛠️ Getting Started
-Download the latest release of PERSIAN_Injection.exe.
+2.  **Run the Application:** Execute the downloaded `PERSIAN_Injection.exe` file. On the first launch, the tool will automatically check for and download `sqlmap` if it's not detected on your system.
 
-Run the application. On the first launch, it will automatically download sqlmap if it's not detected.
+3.  **Prerequisite (Python):** This tool requires **Python** to be installed on your system and correctly added to your system's `PATH` environment variable for `sqlmap` to function correctly. If Python is not found, the tool will display an alert and provide a link to the official Python download page.
 
-Enter your target URL in Step ❶ and click Execute.
+---
 
-Follow the workflow by double-clicking on the results to progress through the next steps.
+## 🛠️ Usage
 
-Prerequisite: This tool requires Python to be installed on your system and correctly added to the Windows PATH environment variable. If Python is not found, the tool will display an alert and provide a link to the official Python download page.
+Once installed, simply launch `PERSIAN_Injection.exe`. In the application:
+1.  Enter your target URL in **Step ❶** and click **Execute**.
+2.  Follow the workflow by double-clicking on the results displayed in the tables to progress through **Step ❷** (Get Tables) and **Step ❸** (Dump Data).
 
-📞 Contact & Support
-For bug reports, feature requests, or to follow other projects, feel free to connect via our Telegram channel:
+---
 
-Telegram: t.me/H373_Team
+### Additional Links:
+📱 **Telegram Channel: [H373_Team](https://t.me/h373_team)**
 
-⚠️ Disclaimer
-This tool is intended for educational, research, and authorized legal purposes (e.g., bug bounty programs, authorized penetration testing) only. The developer assumes no liability and is not responsible for any misuse or damage caused by this program. Always obtain proper authorization before scanning any system.
+---
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+## ⚠️ Disclaimer
+
+> This tool is intended for **educational**, **research**, and **authorized legal purposes** (e.g., bug bounty programs, authorized penetration testing) only. The developer assumes no liability and is not responsible for any misuse or damage caused by this program. Always obtain proper authorization before scanning any system.
